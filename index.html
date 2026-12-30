@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Encargo: soporte</title>
+<style>
+  :root { --fondo:#F4EFE4; --ficha:#FEFEFD; --acento:#F4600B; --tinta:#444340; --suave:#939290; }
+  @media (prefers-color-scheme: dark) { :root { --fondo:#0E1418; --ficha:#2C2B29; --acento:#F89359; --tinta:#E8EEF2; --suave:#9AAAB8; } }
+  body { margin:0; background:var(--fondo); color:var(--tinta); font:17px/1.6 -apple-system, system-ui, sans-serif; }
+  main { max-width:680px; margin:32px auto; padding:0 16px; }
+  .ficha { background:var(--ficha); border-radius:10px; padding:24px 24px 32px; }
+  h1 { font:600 28px/1.2 -apple-system, system-ui, sans-serif; margin:0 0 12px; padding-bottom:12px; border-bottom:2px solid var(--acento); letter-spacing:-.02em; }
+  h2 { font:600 19px/1.3 -apple-system, system-ui, sans-serif; margin:28px 0 6px; }
+  p, li { margin:0 0 10px; }
+  .meta { color:var(--suave); font-size:15px; }
+  a { color:var(--acento); }
+</style>
+</head>
+<body>
+<main>
+<div class="ficha">
+<h1>Encargo</h1>
+<p>Tu CRM de bolsillo: convierte los mensajes, capturas, audios y archivos que compartes desde WhatsApp en fichas de cliente ordenadas, con ítems, total y próximo paso. Todo en tu iPhone.</p>
+<h2>Soporte</h2>
+<p>Si tienes un problema o una sugerencia, escribe en <a href="https://github.com/luishueicha/encargo/issues">github.com/luishueicha/encargo/issues</a>. Indica el modelo de iPhone y la versión de iOS.</p>
+<h2>¿Encargo lee mis chats de WhatsApp?</h2>
+<p>No. iPhone no permite que una app lea los chats de otra. Encargo aparece en el menú Compartir del sistema, dentro de WhatsApp y de cualquier otra app: tú eliges el mensaje, la captura, el audio o el archivo y lo envías a Encargo. Nada más llega a la app.</p>
+<h2>¿Cómo convierte un mensaje en ficha de cliente?</h2>
+<p>El texto compartido se lee tal cual; una captura de pantalla pasa por OCR (Vision); una nota de voz se transcribe en el dispositivo; un PDF se extrae con PDFKit. Luego el extractor (Foundation Models en el iPhone o reglas locales) arma un JSON con cliente, teléfono, etiqueta, ítems, total, moneda, fecha y próximo paso, que puedes revisar y corregir antes de guardar.</p>
+<h2>¿Dónde se guarda lo que comparto?</h2>
+<p>En tu iPhone: la base local de la app y su carpeta privada de adjuntos. No se sube a internet y desaparece si borras el registro o la app. El buzón compartido con la extensión se vacía al guardar o descartar.</p>
+<h2>¿Necesito Apple Intelligence?</h2>
+<p>No. Con Apple Intelligence activado la clasificación y el resumen usan Foundation Models en el iPhone. Sin él, Encargo usa un analizador local de reglas para armar el mismo JSON y avisa en pantalla.</p>
+<h2>¿Qué incluye el plan gratis y qué Encargo Pro?</h2>
+<p>Gratis: hasta 10 clientes y 50 registros, con capturas, audios, documentos, clasificación, recordatorios, tarjeta con marca y recordatorio de seguimiento. Encargo Pro: clientes y registros sin límite, exportar a CSV y JSON, resumen semanal y tarjeta sin la marca.</p>
+<h2>¿Puedo cancelar Encargo Pro?</h2>
+<p>Sí. Gestiona o cancela en Ajustes > tu nombre > Suscripciones, al menos 24 horas antes del fin del período. El plan semanal incluye 3 días de prueba gratis.</p>
+<h2>Privacidad</h2>
+<p><a href="privacidad/">Política de privacidad</a></p>
+</div>
+</main>
+</body>
+</html>
